@@ -8,13 +8,13 @@ else
 	exit
 fi
 
-sudo ip link set down enp2s0
+sudo ip link set down eno1
 
 sleep 10
 
 sudo /etc/init.d/nscd restart
 
-sudo ip link set up enp2s0
+sudo ip link set up eno1
 
 sleep 10
 
