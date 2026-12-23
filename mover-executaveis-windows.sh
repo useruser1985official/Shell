@@ -10,6 +10,14 @@ fi
 
 cd ~/Downloads
 
+ext=`ls | grep torrent`
+
+if [[ $ext ]]; then
+	rm -f *.torrent
+else
+	echo "Nenhum arquivo .torrent encontrado."
+fi
+
 ext=`ls | grep exe`
 
 if [[ $ext ]]; then
